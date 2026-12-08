@@ -1,5 +1,5 @@
 ---
-description: Generate an accommodation document for a person with DTD in the requested jurisdiction and language: US ADA Title I request letter or higher-education disability-services request, French MDPH/RQTH dossier support or lettre d'aménagement de poste, Spanish solicitud de ajustes razonables under RDL 1/2013 or solicitud de grado de discapacidad, plus a clinical summary letter. Every document states that DTD has no statutory recognition and that the framing is by analogy, and includes the family history and profile flags when supplied.
+description: "Generate an accommodation document for a person with DTD in the requested jurisdiction and language: US ADA Title I request letter or higher-education disability-services request, French MDPH/RQTH dossier support or lettre d'aménagement de poste, Spanish solicitud de ajustes razonables under RDL 1/2013 or solicitud de grado de discapacidad, plus a clinical summary letter. Every document states that DTD has no statutory recognition and that the framing is by analogy, and includes the family history and profile flags when supplied."
 argument-hint: '--functional-impact "<text>" [--context workplace|higher-education|k12|clinical|public-accommodation] [--jurisdiction us|fr|es] [--locale en|fr|es]'
 allowed-tools: Read
 ---

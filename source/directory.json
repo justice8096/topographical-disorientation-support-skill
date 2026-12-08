@@ -1,0 +1,50 @@
+{
+  "include": [
+    ".claude-plugin/icon.png",
+    "skills",
+    "commands",
+    "templates",
+    "LICENSE"
+  ],
+  "manifest": {
+    "from": ".claude-plugin/plugin.json",
+    "dropKeys": [
+      "$schema"
+    ]
+  },
+  "forbiddenText": [
+    "node \\$\\{CLAUDE_PLUGIN_ROOT\\}",
+    "scripts/",
+    "wayfinding-audit",
+    "\\bBash\\b",
+    "\\bcurl\\b",
+    "\\bWebFetch\\b",
+    "\\bnpx\\b",
+    "\\bnpm\\b"
+  ],
+  "readme": {
+    "from": "README.md",
+    "dropSections": [
+      "Network use",
+      "Deterministic library",
+      "Build",
+      "Gates"
+    ],
+    "dropLinePatterns": [
+      "^\\[!\\[",
+      "^> \\*\\*AI-Assisted Development\\*\\*",
+      "^\\[Version francaise\\]"
+    ],
+    "append": [
+      "## About this edition",
+      "",
+      "This is the Anthropic directory edition. It holds the skills, commands and templates only: instructions, with no program.",
+      "",
+      "- **No deterministic checks.** The full edition runs a small program before Claude reads untrusted text. This edition cannot, so its results are labelled model-only and unverified.",
+      "- **No network use.** `/area-landmarks` prints an Overpass query and stops. If you choose to run that query on an Overpass service, the coordinates in it go to that service.",
+      "- **Reading tools only.** The commands pre-approve reading tools only. Claude asks for your permission before it writes a file.",
+      "",
+      "The full edition, the source and the build tooling are in the project repository: https://github.com/justice8096/topographical-disorientation-support-skill"
+    ]
+  }
+}

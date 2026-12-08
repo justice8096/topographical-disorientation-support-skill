@@ -1,5 +1,5 @@
 ---
-description: Rewrite a set of directions for a person with DTD: remove direction words, substitute landmark-and-relation phrasing, bind unavoidable sides to a body anchor the user supplies, open with an orientation anchor sentence, and optionally emit a stress-mode card (one step per line). Works in English, French, and Spanish.
+description: "Rewrite a set of directions for a person with DTD: remove direction words, substitute landmark-and-relation phrasing, bind unavoidable sides to a body anchor the user supplies, open with an orientation anchor sentence, and optionally emit a stress-mode card (one step per line). Works in English, French, and Spanish."
 argument-hint: '"<instructions or file>" [--locale en|fr|es] [--landmarks "a, b"] [--body-anchor "watch hand:left"] [--start-facing "..."] [--stress-mode]'
 allowed-tools: Read, Bash(node */scripts/wayfinding-audit.mjs *)
 ---

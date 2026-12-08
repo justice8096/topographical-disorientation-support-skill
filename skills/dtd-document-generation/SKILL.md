@@ -1,6 +1,6 @@
 ---
 name: dtd-document-generation
-description: Drafts accommodation documents for DTD: ADA Title I or Section 504 letters, French MDPH and RQTH support, Spanish ajustes razonables requests, clinical summary letters, and site orientation sheets. Each draft carries the no-statutory-recognition caveat. Use when someone with DTD needs an accommodation request or letter.
+description: "Drafts accommodation documents for DTD: ADA Title I or Section 504 letters, French MDPH and RQTH support, Spanish ajustes razonables requests, clinical summary letters, and site orientation sheets. Each draft carries the no-statutory-recognition caveat. Use when someone with DTD needs an accommodation request or letter."
 ---
 # DTD Document Generation Skill
 

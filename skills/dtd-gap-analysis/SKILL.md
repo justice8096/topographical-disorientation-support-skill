@@ -1,6 +1,6 @@
 ---
 name: dtd-gap-analysis
-description: Gap analysis for DTD across navigation apps, clinical practice, workplaces, and public spaces: direction-word-only guidance, north-up maps, signs without facing information, missing codes and statutory recognition, and routing engines that emit no landmarks. Use for audits, product reviews, or research gaps.
+description: "Gap analysis for DTD across navigation apps, clinical practice, workplaces, and public spaces: direction-word-only guidance, north-up maps, signs without facing information, missing codes and statutory recognition, and routing engines that emit no landmarks. Use for audits, product reviews, or research gaps."
 ---
 # DTD Gap Analysis Skill
 

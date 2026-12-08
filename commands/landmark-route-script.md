@@ -1,5 +1,5 @@
 ---
-description: Produce a complete landmark route script from a list of decision points (with approach and exit bearings) and a landmark list, ranking landmarks at each decision point with the Graser 2016 salience recipe (distance, category weight, same-side-as-turn, before/after, visibility proxy) and writing one orientation-anchored step per decision point. Output is a printable route card in the requested locale.
+description: "Produce a complete landmark route script from a list of decision points (with approach and exit bearings) and a landmark list, ranking landmarks at each decision point with the Graser 2016 salience recipe (distance, category weight, same-side-as-turn, before/after, visibility proxy) and writing one orientation-anchored step per decision point. Output is a printable route card in the requested locale."
 argument-hint: '--decision-points <json> [--landmarks <json>] [--locale en|fr|es] [--body-anchor "watch hand:left"] [--stress-mode]'
 allowed-tools: Read
 ---

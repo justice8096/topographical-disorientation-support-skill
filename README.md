@@ -21,7 +21,11 @@ Two optional comorbid profiles are supported and labelled Grade C: **viewpoint s
 
 ## Scope and limits
 
-This is a reading aid for a person on foot or as a passenger. It is not a driving aid and must not be used as the sole guidance in a vehicle or anywhere a wrong turn is dangerous. The area-landmarks command sends the coordinates you give it to a public OpenStreetMap Overpass mirror, so do not query a location you would not want a third party to see; use `--offline` to get the query text instead. Family-history paragraphs in generated documents describe relatives; their information is theirs to disclose, so confirm with them before sending such a document anywhere.
+This is a reading aid for a person on foot or as a passenger. It is not a driving aid and must not be used as the sole guidance in a vehicle or anywhere a wrong turn is dangerous. Family-history paragraphs in generated documents describe relatives; their information is theirs to disclose, so confirm with them before sending such a document anywhere.
+
+## Network use
+
+The area-landmarks command sends the coordinates you give it to a public OpenStreetMap Overpass mirror, so do not query a location you would not want a third party to see; use `--offline` to get the query text instead.
 
 ## Skills and commands
 
@@ -65,6 +69,12 @@ The research base, with grades, is in `docs/research/research-foundation-2026-10
 ## Gates
 
 Before release: `post-commit-audit`, dyslexia-support-skill content check, dyscalculia-support-skill content check (distances, bearings, and clock-face positions are numeric), plus `test-security.ts`.
+
+## Data and Privacy
+
+- The plugin collects nothing and stores nothing.
+- Claude reads only the files and text you give it. Location details and family history in them stay in your own files and in your Claude conversation, unless you choose to run an Overpass query (see the notes on network use).
+- Your Claude conversation is covered by Anthropic's privacy policy: https://www.anthropic.com/legal/privacy
 
 ## Licence
 
