@@ -64,7 +64,7 @@ Output formats: Claude Code plugin (`dist/claude-plugin`, also synced to the rep
 
 ## Evidence
 
-The research base, with grades, is in `docs/research/research-foundation-2026-10-17.md`. Key sources: Iaria et al. 2009; Iaria and Barton 2010; Barclay et al. 2016; Burles and Iaria 2020; van der Ham et al. 2025 (systematic review); Piccardi et al. 2022; Thaler et al. 2025; Brown et al. 2020; Wunderlich, Grieger and Gramann 2022; Pazzaglia and De Beni 2006; McKenzie and Klippel 2016; Graser 2016.
+The research base, with grades, is in the [research foundation](https://github.com/justice8096/topographical-disorientation-support-skill/blob/main/docs/research/research-foundation-2026-10-17.md). Key sources: Iaria et al. 2009; Iaria and Barton 2010; Barclay et al. 2016; Burles and Iaria 2020; van der Ham et al. 2025 (systematic review); Piccardi et al. 2022; Thaler et al. 2025; Brown et al. 2020; Wunderlich, Grieger and Gramann 2022; Pazzaglia and De Beni 2006; McKenzie and Klippel 2016; Graser 2016.
 
 ## Gates
 
@@ -73,7 +73,7 @@ Before release: `post-commit-audit`, dyslexia-support-skill content check, dysca
 ## Data and Privacy
 
 - The plugin collects nothing and stores nothing.
-- Claude reads only the files and text you give it. Location details and family history in them stay in your own files and in your Claude conversation, unless you choose to run an Overpass query (see the notes on network use).
+- Claude reads only the files and text you give it. Location details and family history in them stay in your own files and in your Claude conversation. The one exception is an Overpass query that you choose to run (see the notes on network use).
 - Your Claude conversation is covered by Anthropic's privacy policy: https://www.anthropic.com/legal/privacy
 
 ## Licence

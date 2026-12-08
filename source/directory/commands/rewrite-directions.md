@@ -58,7 +58,7 @@ Plain text route card (see `templates/route-card-template.md`), followed by a sh
 ## What this edition enforces
 Nothing is enforced in code here. The full edition's rewriter strips control and Unicode format characters and the characters `< > { } [ ] \`` from landmark names, the body anchor, the start-facing text and every step. It refuses input over 200,000 characters and performs no network or file access.
 
-In this edition, remove those characters yourself when you copy a name or a step into the card, and ask the user to split longer input.
+In this edition, remove those characters yourself when you copy a name or a step into the card, and ask the user to split input longer than about 200,000 characters (roughly 70 pages).
 
 ## Related
 - `wayfinding-prosthetics` skill, sections 1 and 4
