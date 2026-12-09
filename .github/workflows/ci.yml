@@ -51,6 +51,9 @@ jobs:
       - name: Bundled CLI tests
         run: npx tsx test-cli.ts --verbose
 
+      - name: Build and gate the directory edition
+        run: npx tsx build-directory.ts
+
       - name: Security audit
         run: npm audit --audit-level=high
 

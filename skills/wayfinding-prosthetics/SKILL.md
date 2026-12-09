@@ -1,6 +1,6 @@
 ---
 name: wayfinding-prosthetics
-description: Wayfinding support for DTD: rewrite directions into landmark form with no left, right, or compass words, build landmark route scripts, apply heading-up map rules, and write stress-mode cards. Use when someone with topographical disorientation or getting lost needs landmark directions in English, French, or Spanish.
+description: "Wayfinding support for DTD: rewrite directions into landmark form with no left, right, or compass words, build landmark route scripts, apply heading-up map rules, and write stress-mode cards. Use when someone with topographical disorientation or getting lost needs landmark directions in English, French, or Spanish."
 ---
 # Wayfinding Prosthetics and Remediation Skill
 

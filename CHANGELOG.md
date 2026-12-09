@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here. Tags: [evidence] research-driven content change, [regulatory] legal or standards change, [defect] correction, [security] security fix or test, [tooling] build or test infrastructure.
 
+## [0.2.0] - 2026-12-08
+
+### Added
+- Directory edition for the Anthropic plugin directory, which accepts only instruction files and reading tools from a publisher that is not a Verified organization. `tooling/build-directory.ts` builds it into `dist/directory/` and gates it; `publish-directory.yml` commits it to the `directory` branch on each version tag.
+- `source/directory/commands/`: directory-only versions of the four commands that run the bundled program (area-landmarks, place-references, rewrite-directions, wayfinding-content-check). Each declares the sections that differ; every other section must equal the generic source, or the build fails.
+- In the directory edition those commands label their results model-only, and area-landmarks makes no network request: it prints the Overpass query for the user to run.
+- README: Network use and Data and Privacy sections.
+
+### Fixed [defect]
+- Every skill and command description in the YAML front matter is now double-quoted. They held a colon followed by a space, which a strict YAML parser rejects.
+
 ## [0.1.8] - 2026-10-18
 
 ### Changed

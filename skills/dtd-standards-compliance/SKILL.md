@@ -1,6 +1,6 @@
 ---
 name: dtd-standards-compliance
-description: Clinical and legal framing for developmental topographical disorientation (DTD, atopia) with evidence grades: what it is, screening instruments, the lack of a DTD-specific ICD-11 or DSM-5-TR code, and accommodation framing in the US, France, and Spain. Use for getting lost, left-right confusion, or whether DTD counts as a disability.
+description: "Clinical and legal framing for developmental topographical disorientation (DTD, atopia) with evidence grades: what it is, screening instruments, the lack of a DTD-specific ICD-11 or DSM-5-TR code, and accommodation framing in the US, France, and Spain. Use for getting lost, left-right confusion, or whether DTD counts as a disability."
 ---
 # DTD Standards and Clinical Framing Skill
 
